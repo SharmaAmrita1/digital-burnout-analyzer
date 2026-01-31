@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="/static/style.css">
+
+    <!-- Correct Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>📊 Analysis Result</h1>
+
+    <div class="result-card {{ level }}">
+        <h2>Burnout Score: {{ score }}/100</h2>
+        <h3>Risk Level: {{ level }}</h3>
+        <p>{{ advice }}</p>
+    </div>
+
+    <canvas id="burnoutChart"></canvas>
+
+    <a class="back-btn" href="/">Analyze Again</a>
+</div>
+
+<script>
+    const ctx = document.getElementById('burnoutChart').getContext('2d');
+
+    const burnoutScore = Number("{{ score }}");
+
+    new Chart(ctx, {
+        type: 'bar',
+        data: {
+            labels: ['Burnout Score'],
+            datasets: [{
+                label: 'Score',
+                data: [burnoutScore]
+            }]
+        },
+        options: {
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    max: 100
+                }
+            }
+        }
+    });
+</script>
+
+</body>
+</html>

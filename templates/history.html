@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>History</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📜 Your Analysis History</h1>
+
+    {% for r in records %}
+        <div class="result-card {{ r.risk_level }}">
+            <p>Score: {{ r.burnout_score }}/100</p>
+            <p>Risk: {{ r.risk_level }}</p>
+            <small>{{ r.created_at }}</small>
+        </div>
+    {% endfor %}
+
+    <a class="back-btn" href="/">Back</a>
+</div>
+
+</body>
+</html>

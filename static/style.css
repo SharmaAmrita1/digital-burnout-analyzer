@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fbd3b7, #f9bfa7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main card */
+.container {
+    background: #fffaf6;
+    padding: 35px;
+    width: 380px;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(176, 106, 73, 0.25);
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Headings */
+h1, h2 {
+    text-align: center;
+    color: #8b5e3c;
+    margin-bottom: 22px;
+    font-weight: 600;
+}
+
+/* Input fields */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border: 1px solid #e6cfc1;
+    outline: none;
+    font-size: 14px;
+    background: #fff;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #d99a6c;
+    box-shadow: 0 0 6px rgba(217, 154, 108, 0.5);
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #e38b5b, #d2703c);
+    color: #fff;
+    border: none;
+    border-radius: 14px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(211, 112, 60, 0.35);
+}
+
+/* Result box */
+.result {
+    margin-top: 20px;
+    padding: 15px;
+    background: #fff0e6;
+    border-left: 5px solid #e38b5b;
+    border-radius: 12px;
+    color: #5c4033;
+}
+
+/* Risk level colors */
+.low {
+    color: #6a9c78;
+    font-weight: 600;
+}
+
+.medium {
+    color: #d99a00;
+    font-weight: 600;
+}
+
+.high {
+    color: #c44536;
+    font-weight: 600;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #d2703c;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile responsive */
+@media (max-width: 450px) {
+    .container {
+        width: 90%;
+        padding: 25px;
+    }
+}
+
